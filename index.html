@@ -1,178 +1,226 @@
-<!DOCTYPE html>
+<<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rinku Gupta — Frontend Developer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rinku Gupta | Frontend Developer, Indore</title>
+  <meta name="description" content="Portfolio of Rinku Gupta, a frontend developer in Indore working with React.js, JavaScript, HTML, CSS and the MERN stack.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="blob blob1"></div>
-<div class="blob blob2"></div>
-<div class="blob blob3"></div>
+  <header class="site">
+    <div class="wrap bar">
+      <a class="logo" href="#top" aria-label="Rinku Gupta, back to top">Rinku Gupta</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-<nav class="topbar">
-  <div class="logo">RG.</div>
-  <div class="nav-links">
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
-
-<section class="hero" id="hero">
-  <div class="hero-grid">
-    <div class="hero-left">
-      <div class="eyebrow"><span class="dot"></span>Open to frontend opportunities</div>
-      <h1 class="hero-name">Hi, I'm <span class="grad">Rinku Gupta</span></h1>
-      <div class="type-line">&gt; <span class="typed" id="typed"></span><span class="type-cursor"></span></div>
-      <p class="hero-desc">I build clean, responsive interfaces with HTML, CSS, JavaScript, Bootstrap &amp; React.js. Recently completed a frontend internship at AlphaWizzMe.</p>
-      <div class="btn-row">
-        <a href="#projects" class="btn btn-primary">View Projects →</a>
-        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+  <main id="top">
+    <section class="hero" style="border-top:0">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="status">Open to opportunities across all locations in India and willing to relocate.</span>
+          <h1>Frontend developer building responsive web interfaces.</h1>
+          <p class="lead">I work with React.js, JavaScript, HTML, CSS and Bootstrap, and I am currently learning the MERN stack. I turn Figma designs into fast, reusable and cross-browser compatible pages.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">View projects</a>
+            <a class="btn ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+        <div class="photo">
+          <img src="ruhuprofile.jpeg" alt="Portrait of Rinku Gupta" width="320" height="400" onerror="this.onerror=null;this.src='ruhu.png';">
+        </div>
       </div>
-    </div>
+    </section>
 
-    <div class="photo-wrap">
-      <div class="photo-ring"></div>
-      <div class="photo-inner">
-        <img src="ruhuphoto.jpg" alt="Rinku Gupta">
+    <section id="about" class="alt">
+      <div class="wrap about-grid">
+        <div>
+          <h2>About me</h2>
+          <p>I am a frontend developer fresher with hands-on experience in HTML5, CSS3, JavaScript, Bootstrap and React.js, gained through an internship and personal projects.</p>
+          <p>At my internship I converted Figma designs into working web pages, built reusable components and fixed performance issues. I am currently learning the MERN stack (MongoDB, Express.js, React.js and Node.js) along with REST APIs, and I am looking for an entry-level role where I can grow into full-stack development.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Frontend Developer</dd></div>
+          <div><dt>Location</dt><dd>Indore, Madhya Pradesh</dd></div>
+          <div><dt>Currently learning</dt><dd>MERN stack</dd></div>
+          <div><dt>Internship</dt><dd>Alphabizz Technologies</dd></div>
+          <div><dt>Education</dt><dd>MBA, DAVV Indore</dd></div>
+          <div><dt>Version control</dt><dd>Git and GitHub</dd></div>
+        </dl>
       </div>
-      <div class="photo-badge"><span class="dot"></span>Available for work</div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section id="about" data-reveal>
-  <div class="sec-label">// about</div>
-  <h2 class="sec-title">Who I am</h2>
-  <div class="about-grid">
-    <div>
-      <p>I'm a frontend developer in progress, currently building my skills in HTML, CSS, JavaScript, Bootstrap and React.js. I like turning ideas into interfaces that actually feel good to use — from small interactive games to full websites.</p>
-      <p>I completed a hands-on internship at <strong>AlphaWizzMe</strong>, where I worked on real client-style projects using HTML, CSS and Bootstrap. Alongside that, I build my own projects to practice JavaScript logic and UI design.</p>
-    </div>
-    <div class="about-card">
-      <div class="row"><span class="k">ROLE</span><span class="v">Frontend Developer</span></div>
-      <div class="row"><span class="k">CURRENTLY LEARNING</span><span class="v">React.js</span></div>
-      <div class="row"><span class="k">INTERNSHIP</span><span class="v">AlphaWizzMe</span></div>
-      <div class="row"><span class="k">PROJECTS BUILT</span><span class="v">5+</span></div>
-      <div class="row"><span class="k">VERSION CONTROL</span><span class="v">GitHub</span></div>
-      <div class="row"><span class="k">LOCATION</span><span class="v">Indore, MP</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="skills" data-reveal>
-  <div class="sec-label">// skills</div>
-  <h2 class="sec-title">What I work with</h2>
-  <div class="skills-grid">
-    <div class="skill-card">
-      <div class="skill-top"><span class="skill-name"><span class="icon">🧱</span>HTML5</span><span class="skill-pct">90%</span></div>
-      <div class="bar-track"><div class="bar-fill" data-pct="90"></div></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-top"><span class="skill-name"><span class="icon">🎨</span>CSS3</span><span class="skill-pct">85%</span></div>
-      <div class="bar-track"><div class="bar-fill" data-pct="85"></div></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-top"><span class="skill-name"><span class="icon">⚡</span>JavaScript</span><span class="skill-pct">75%</span></div>
-      <div class="bar-track"><div class="bar-fill" data-pct="75"></div></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-top"><span class="skill-name"><span class="icon">🅱️</span>Bootstrap</span><span class="skill-pct">80%</span></div>
-      <div class="bar-track"><div class="bar-fill" data-pct="80"></div></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-top"><span class="skill-name"><span class="icon">⚛️</span>React.js</span><span class="skill-pct">50%</span></div>
-      <div class="bar-track"><div class="bar-fill" data-pct="50"></div></div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-top"><span class="skill-name"><span class="icon">🐙</span>GitHub</span><span class="skill-pct">70%</span></div>
-      <div class="bar-track"><div class="bar-fill" data-pct="70"></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="projects" data-reveal>
-  <div class="sec-label">// projects</div>
-  <h2 class="sec-title">Things I've built</h2>
-
-  <div class="project-card">
-    <span class="project-tag">PROJECT</span>
-    <div class="project-body">
-      <h3>Cafe Rythm 27 ☕</h3>
-      <p>A cozy, vintage-style café website — built from scratch with HTML, CSS and JavaScript, serving up a warm, welcoming vibe for coffee, shakes and comfort food lovers.</p>
-      <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-    </div>
-    <a href="  https://codewithruhu.github.io/caferythm_27/" target="_blank" class="live-demo">live Demo →</a>
-  </div>
-
-  <div class="project-card">
-    <span class="project-tag internship">INTERNSHIP</span>
-    <div class="project-body">
-      <h3>flywithshub-apsho</h3>
-      <p>Built during my internship at AlphaWizzMe using HTML, CSS and Bootstrap.</p>
-      <div class="stack"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
-    </div>
-    <a href="https://codewithruhu.github.io/flywithshub-apsho/" target="_blank" class="live-demo">Live Demo →</a> 
-  </div>
-
-  <div class="project-card">
-    <span class="project-tag progress">IN PROGRESS</span>
-    <div class="project-body">
-      <h3>chhath-puja-landing-page</h3>
-      <p>A website dedicated to Chhath Puja, currently being built with HTML, CSS and JavaScript.</p>
-      <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-    </div>
-    <a href=" https://codewithruhu.github.io/chhath-puja-landing-page/" target="_blank" class="live-demo">Live Demo →</a>
-  </div>
-
-  <div class="project-card">
-    <span class="project-tag">PROJECT</span>
-    <div class="project-body">
-      <h3>Product Admin Dashboard</h3>
-      <p>A responsive admin dashboard built with React.js to manage products through a clean, easy-to-use interface.</p>
-      <div class="stack"><span>React.js</span><span>JavaScript</span><span>CSS</span></div>
-    </div>
-    <a href="https://product-admin-dashboard-topaz.vercel.app/login" target="_blank" class="live-demo">Live Demo →</a>
-  </div>
-
-  <div class="project-card">
-    <span class="project-tag">MINI GAMES</span>
-    <div class="project-body">
-      <h3>JS Practice Games</h3>
-      <p>Small interactive games built to practice JavaScript logic and DOM manipulation.</p>
-      <div class="games-row">
-        <a href="https://codewithruhu.github.io/Tic_Tac_Toe/" target="_blank" class="game-card"><span class="emoji">⭕</span><span class="gname">Tic Tac Toe</span></a>
-        <a href="https://codewithruhu.github.io/-Rock-Paper-Scissors-Game/" target="_blank" class="game-card"><span class="emoji">✂️</span><span class="gname">Rock Paper Scissors</span></a>
-        <a href=" https://codewithruhu.github.io/Calculator/" target="_blank" class="game-card"><span class="emoji">🧮</span><span class="gname">Calculator</span></a>
+    <section id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <p class="sub">The technologies I use to build and ship web interfaces.</p>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <p class="note">Main focus</p>
+            <ul class="chips">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React.js</li><li>Bootstrap</li><li>Responsive design</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>MERN stack</h3>
+            <p class="note">Currently learning</p>
+            <ul class="chips">
+              <li>MongoDB</li><li>Express.js</li><li>Node.js</li><li>REST APIs</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <p class="note">Daily workflow</p>
+            <ul class="chips">
+              <li>Git</li><li>GitHub</li><li>VS Code</li><li>Figma to code</li>
+            </ul>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<section id="contact" data-reveal>
-  <div class="contact-wrap">
-    <div class="sec-label" style="justify-content:center; display:flex;">// contact</div>
-    <h2 class="sec-title">Let's connect</h2>
-    <p>Open to frontend developer opportunities and internships. Feel free to reach out — I'd love to talk.</p>
-    <div class="contact-links">
-      <a href="https://mail.google.com/mail/?view=cm&amp;to=ruhugupta07@gmail.com&amp;su=Hello%20Rinku" target="_blank" rel="noopener">✉️ Email</a>
-      <a href="https://www.linkedin.com/in/rinku-gupta-2558042a1/" target="_blank" rel="noopener">💼 LinkedIn</a>
-      <a href="https://github.com/CodewithRuhu" target="_blank" rel="noopener">🐙 GitHub</a>
-    </div>
-  </div>
-</section>
+    <section id="experience" class="alt">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <p class="sub">Hands-on work on real client-style projects.</p>
+        <div class="role">
+          <div>
+            <h3>Frontend Developer Intern</h3>
+            <span class="org">Alphabizz Technologies</span>
+          </div>
+          <time datetime="2026">2026 to present</time>
+        </div>
+        <ul class="role-list">
+          <li>Built responsive web interfaces using HTML, CSS and JavaScript.</li>
+          <li>Converted Figma designs into functional web pages with the UI/UX team.</li>
+          <li>Created reusable, responsive components for web applications.</li>
+          <li>Debugged and optimized frontend code for better performance.</li>
+          <li>Used Git and GitHub for version control.</li>
+        </ul>
+      </div>
+    </section>
 
-<footer>
-  &lt;/&gt; built with HTML, CSS &amp; JS — © <span id="year"></span> Rinku Gupta
-</footer>
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="sub">Each project has a live demo you can open.</p>
 
-<script src="script.js"></script>
+        <article class="project">
+          <div>
+            <h3>Product Admin Dashboard <span class="tag">React.js</span></h3>
+            <p>A responsive admin dashboard for managing products, built with reusable React components and a clean, easy-to-use interface.</p>
+            <ul class="chips tech"><li>React.js</li><li>JavaScript</li><li>CSS3</li></ul>
+          </div>
+          <div class="project-links">
+            <a href="https://product-admin-dashboard-topaz.vercel.app/login" target="_blank" rel="noopener">Live demo</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>APSHO Website <span class="tag">Internship</span></h3>
+            <p>Responsive web pages built from Figma designs during my internship, with reusable UI components and cross-browser compatibility.</p>
+            <ul class="chips tech"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Bootstrap</li></ul>
+          </div>
+          <div class="project-links">
+            <a href="https://codewithruhu.github.io/flywithshub-apsho/" target="_blank" rel="noopener">Live demo</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>Cafe Rythm 27</h3>
+            <p>A vintage-style café website built from scratch, designed around coffee, shakes and comfort food.</p>
+            <ul class="chips tech"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </div>
+          <div class="project-links">
+            <a href="https://codewithruhu.github.io/caferythm_27/" target="_blank" rel="noopener">Live demo</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>Chhath Puja Landing Page <span class="tag wip">In progress</span></h3>
+            <p>A website dedicated to Chhath Puja, currently being built with HTML, CSS and JavaScript.</p>
+            <ul class="chips tech"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </div>
+          <div class="project-links">
+            <a href="https://codewithruhu.github.io/chhath-puja-landing-page/" target="_blank" rel="noopener">Live demo</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>JavaScript Practice Games</h3>
+            <p>Small interactive games built to practice JavaScript logic and DOM manipulation.</p>
+            <ul class="chips tech"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </div>
+          <div class="project-links">
+            <a href="https://codewithruhu.github.io/Tic_Tac_Toe/" target="_blank" rel="noopener">Tic Tac Toe</a>
+            <a href="https://codewithruhu.github.io/-Rock-Paper-Scissors-Game/" target="_blank" rel="noopener">Rock Paper Scissors</a>
+            <a href="https://codewithruhu.github.io/Calculator/" target="_blank" rel="noopener">Calculator</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="alt">
+      <div class="wrap">
+        <h2>Education</h2>
+        <p class="sub" style="margin-bottom:28px">I completed my MBA, but my strong interest is in web development. I want to build my career as a developer and keep growing in this field.</p>
+        <div class="edu">
+          <div class="edu-item">
+            <div>
+              <h3>Master of Business Administration (MBA)</h3>
+              <p>School of Economics, DAVV, Indore</p>
+            </div>
+            <time>2024 to 2026</time>
+          </div>
+          <div class="edu-item">
+            <div>
+              <h3>Bachelor of Arts (BA)</h3>
+              <p>Arihant Education, DAVV, Indore</p>
+            </div>
+            <time>2020 to 2023</time>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p class="sub">I am open to frontend and MERN stack opportunities for freshers in Indore. Send me a message and I will reply soon.</p>
+        <ul class="contact-list">
+          <li><a href="mailto:ruhugupta07@gmail.com"><span>Email</span><strong>ruhugupta07@gmail.com</strong></a></li>
+          <li><a href="tel:+917067750231"><span>Phone</span><strong>+91 70677 50231</strong></a></li>
+          <li><a href="https://www.linkedin.com/in/rinku-gupta-2558042a1/" target="_blank" rel="noopener"><span>LinkedIn</span><strong>Rinku Gupta</strong></a></li>
+          <li><a href="https://github.com/CodewithRuhu" target="_blank" rel="noopener"><span>GitHub</span><strong>CodewithRuhu</strong></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; <span id="year">2026</span> Rinku Gupta. Built with HTML, CSS and JavaScript.</div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
